@@ -1,9 +1,5 @@
 import type { Product, ProductVariant } from '../../types/product';
-import {
-  WHATSAPP_DISPLAY_PHONE,
-  buildProductWhatsAppMessage,
-  buildProductWhatsAppUrl,
-} from '../../utils/whatsapp';
+import { buildProductWhatsAppUrl } from '../../utils/whatsapp';
 import { analytics } from '../../utils/analytics';
 import { WhatsAppIcon } from '../ui/WhatsAppIcon';
 
@@ -15,10 +11,9 @@ interface WhatsAppButtonProps {
 export function WhatsAppButton({ product, selectedVariant }: WhatsAppButtonProps) {
   const isAvailable = selectedVariant ? selectedVariant.inStock : product.inStock;
   const href = buildProductWhatsAppUrl(product, selectedVariant);
-  const messagePreview = buildProductWhatsAppMessage(product, selectedVariant);
 
   return (
-    <div className="flex flex-col gap-3 pt-1">
+    <div className="pt-1">
       <a
         href={href}
         target="_blank"
@@ -37,19 +32,6 @@ export function WhatsAppButton({ product, selectedVariant }: WhatsAppButtonProps
             : 'Consultar sobre pedido por WhatsApp'}
         </span>
       </a>
-
-      <div
-        className={`rounded-xl px-4 py-3 border text-xs leading-relaxed ${
-          isAvailable
-            ? 'bg-[#FAF7F2] border-[#EAE2D6] text-[#6E584A]'
-            : 'bg-[#FBF2E1] border-[#DFC88E] text-[#6E584A]'
-        }`}
-      >
-        <p className="font-medium text-[#3B2314] mb-0.5">
-          Mensaje listo para WhatsApp ({WHATSAPP_DISPLAY_PHONE}):
-        </p>
-        <p className="italic">“{messagePreview}”</p>
-      </div>
     </div>
   );
 }
