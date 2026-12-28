@@ -1,0 +1,57 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" fill="#FFFFFF"/>
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B1247" stop-opacity="0.24"/>
+      <stop offset="68%" stop-color="#3B1247" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#3B1247" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plumBox" x1="172" y1="168" x2="430" y2="622" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B217A"/>
+      <stop offset="48%" stop-color="#4B1259"/>
+      <stop offset="100%" stop-color="#2D0A38"/>
+    </linearGradient>
+    <linearGradient id="roseGold" x1="172" y1="382" x2="424" y2="382" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B97B7C"/>
+      <stop offset="35%" stop-color="#F2CFC6"/>
+      <stop offset="68%" stop-color="#D7A198"/>
+      <stop offset="100%" stop-color="#9A6165"/>
+    </linearGradient>
+    <linearGradient id="jarCap" x1="464" y1="440" x2="624" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B57B7B"/>
+      <stop offset="28%" stop-color="#F5D7CE"/>
+      <stop offset="62%" stop-color="#D9A8A0"/>
+      <stop offset="100%" stop-color="#8F5A5E"/>
+    </linearGradient>
+    <linearGradient id="jarGlass" x1="468" y1="530" x2="620" y2="530" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E0F4D"/>
+      <stop offset="30%" stop-color="#752887"/>
+      <stop offset="68%" stop-color="#4D145B"/>
+      <stop offset="100%" stop-color="#2A0933"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="400" cy="634" rx="260" ry="24" fill="url(#sh)"/>
+  <!-- Plum Box -->
+  <rect x="176" y="168" width="248" height="454" rx="6" fill="url(#plumBox)"/>
+  <rect x="176" y="168" width="248" height="14" fill="url(#roseGold)"/>
+  <text x="300" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="1.2" fill="#F3D6D0">Kruidvat</text>
+  <text x="300" y="274" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="300" letter-spacing="4" fill="#FFFFFF">SKIN</text>
+  <text x="300" y="308" text-anchor="middle" font-family="system-ui, sans-serif" font-size="23" font-weight="300" letter-spacing="4" fill="#F3E8FF">SCIENCE</text>
+  <text x="300" y="358" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4" fill="#F5D0C5">FIRMING LUMINOUS</text>
+  <rect x="176" y="376" width="248" height="36" fill="url(#roseGold)"/>
+  <text x="300" y="400" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="1.8" fill="#320A3D">EYE CREAM</text>
+  <text x="300" y="446" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#FFFFFF">Celligent®</text>
+  <circle cx="300" cy="494" r="24" fill="#3B0D47" stroke="#EAB8B0" stroke-width="1.5"/>
+  <text x="300" y="500" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">55+</text>
+  <text x="300" y="556" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#E9D5FF">Anti-rides &amp; éclairant</text>
+  <text x="300" y="592" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#F5D0C5">15 ml e</text>
+
+  <!-- Compact Eye Cream Jar -->
+  <path d="M466 490 H622 V594 C622 612 604 622 544 622 C484 622 466 612 466 594 Z" fill="url(#jarGlass)"/>
+  <rect x="464" y="438" width="160" height="54" rx="10" fill="url(#jarCap)"/>
+  <rect x="464" y="484" width="160" height="8" fill="#FCE7F3" fill-opacity="0.35"/>
+  <text x="544" y="528" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="1" fill="#F5D0C5">SKIN SCIENCE 55+</text>
+  <text x="544" y="552" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#FFFFFF">EYE CREAM</text>
+  <text x="544" y="576" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#E9D5FF">FIRMING LUMINOUS</text>
+  <text x="544" y="600" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#F5D0C5">15 ml</text>
+</svg>

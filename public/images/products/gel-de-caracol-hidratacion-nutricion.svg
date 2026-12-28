@@ -1,0 +1,52 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" fill="#FFFFFF"/>
+  <defs>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E2923" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#1E2923" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#1E2923" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lid" x1="180" y1="220" x2="620" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7EAE8"/>
+      <stop offset="22%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#F7F8F7"/>
+      <stop offset="86%" stop-color="#E2E6E4"/>
+      <stop offset="100%" stop-color="#CFD5D1"/>
+    </linearGradient>
+    <linearGradient id="greenBand" x1="192" y1="330" x2="608" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E6B32"/>
+      <stop offset="25%" stop-color="#22A954"/>
+      <stop offset="55%" stop-color="#14803D"/>
+      <stop offset="85%" stop-color="#0C5D2B"/>
+      <stop offset="100%" stop-color="#08421E"/>
+    </linearGradient>
+    <linearGradient id="jarBody" x1="194" y1="450" x2="606" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E3E6E4"/>
+      <stop offset="18%" stop-color="#FAFBF9"/>
+      <stop offset="52%" stop-color="#FFFFFF"/>
+      <stop offset="84%" stop-color="#EAECEB"/>
+      <stop offset="100%" stop-color="#D5DAD7"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="400" cy="618" rx="228" ry="26" fill="url(#shadow)"/>
+  <!-- Jar Body -->
+  <path d="M194 345 H606 V566 C606 594 568 614 400 614 C232 614 194 594 194 566 Z" fill="url(#jarBody)" stroke="#DCE1DE" stroke-width="2"/>
+  <!-- Metallic Green Accent Band -->
+  <rect x="193" y="328" width="414" height="24" rx="4" fill="url(#greenBand)"/>
+  <!-- Rounded White Lid -->
+  <path d="M204 256 C204 218 274 200 400 200 C526 200 596 218 596 256 V328 H204 Z" fill="url(#lid)" stroke="#DDE2DF" stroke-width="2"/>
+  <ellipse cx="400" cy="232" rx="164" ry="18" fill="#FFFFFF" opacity="0.6"/>
+  <!-- Minimalist Pharmacy Label -->
+  <rect x="218" y="378" width="364" height="194" rx="12" fill="#FFFFFF" fill-opacity="0.92" stroke="#E4ECE6" stroke-width="1.5"/>
+  <!-- Snail Line Emblem -->
+  <g transform="translate(474, 404)" stroke="#17853F" stroke-width="2.6" fill="none" stroke-linecap="round">
+    <path d="M36 44 C18 44 10 34 10 22 C10 10 20 4 32 4 C44 4 52 12 52 24 C52 34 44 40 34 40 C26 40 21 34 21 26 C21 20 26 16 32 16 C37 16 40 20 40 25"/>
+    <path d="M4 44 H66 C74 44 80 39 82 32"/>
+    <path d="M74 34 L79 20 M66 36 L68 22"/>
+  </g>
+  <text x="242" y="426" font-family="Georgia, serif" font-style="italic" font-size="28" font-weight="700" fill="#146F35">SlakkenGel</text>
+  <text x="242" y="448" font-family="system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1.6" fill="#476351">CONCENTRÉE VERZORGING</text>
+  <text x="242" y="482" font-family="Georgia, serif" font-style="italic" font-size="24" font-weight="600" fill="#1A7D3E">Gel d'escargot</text>
+  <text x="242" y="514" font-family="Georgia, serif" font-style="italic" font-size="22" font-weight="600" fill="#0F5A2A">Snail Gel</text>
+  <text x="242" y="544" font-family="system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="1" fill="#64786B">INTENSIVE SKIN RENEWAL · 50 ml e</text>
+</svg>

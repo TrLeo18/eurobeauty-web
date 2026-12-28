@@ -1,0 +1,56 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" fill="#FFFFFF"/>
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5C3B28" stop-opacity="0.22"/>
+      <stop offset="68%" stop-color="#5C3B28" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#5C3B28" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="packCard" x1="274" y1="154" x2="526" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2DCCB"/>
+      <stop offset="50%" stop-color="#E6C5AE"/>
+      <stop offset="100%" stop-color="#F4E3D6"/>
+    </linearGradient>
+    <linearGradient id="nailNude" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BC866B"/>
+      <stop offset="28%" stop-color="#E5B79E"/>
+      <stop offset="52%" stop-color="#D49E83"/>
+      <stop offset="85%" stop-color="#B87E62"/>
+      <stop offset="100%" stop-color="#9A664E"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="400" cy="672" rx="188" ry="20" fill="url(#sh)"/>
+  <!-- Top Clear Hanging Tab -->
+  <rect x="274" y="102" width="252" height="58" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="356" y="120" width="88" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Blister Pack Main Card -->
+  <rect x="274" y="150" width="252" height="516" rx="10" fill="url(#packCard)" stroke="#DFC5B2" stroke-width="2"/>
+  <!-- Header Typography -->
+  <text x="296" y="182" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#4A2D1F">M</text>
+  <text x="296" y="194" font-family="system-ui, sans-serif" font-size="8" font-weight="600" letter-spacing="0.8" fill="#6E4E3D">MEDIUM</text>
+  <text x="400" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="600" letter-spacing="1" fill="#3B2314">imPRESS</text>
+  <text x="400" y="266" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="400" letter-spacing="1.5" fill="#5A3926">color</text>
+  <text x="400" y="292" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#6E4E3D">PRESS-ON MANICURE</text>
+  <!-- Coffin Shape Badge -->
+  <circle cx="478" cy="340" r="28" fill="#2A1C15"/>
+  <text x="478" y="337" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Coffin</text>
+  <text x="478" y="351" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#E6C5AE">Shape</text>
+  <!-- Clear Window Showing Coffin Nude Caramel Press-On Nails -->
+  <rect x="302" y="314" width="136" height="298" rx="18" fill="#FFFFFF" fill-opacity="0.55" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Row 1 Top Single Nail -->
+  <path d="M352 330 H388 L394 388 C394 402 384 410 370 410 C356 410 346 402 346 388 Z" fill="url(#nailNude)"/>
+  <path d="M358 338 L363 392" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round"/>
+  <!-- Row 2 Pair of Nails -->
+  <path d="M324 424 H358 L364 484 C364 497 355 504 341 504 C327 504 318 497 318 484 Z" fill="url(#nailNude)"/>
+  <path d="M330 432 L334 486" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M382 424 H416 L422 484 C422 497 413 504 399 504 C385 504 376 497 376 484 Z" fill="url(#nailNude)"/>
+  <path d="M388 432 L392 486" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Row 3 Pair of Nails -->
+  <path d="M324 516 H358 L364 574 C364 587 355 594 341 594 C327 594 318 587 318 574 Z" fill="url(#nailNude)"/>
+  <path d="M330 524 L334 576" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M382 516 H416 L422 574 C422 587 413 594 399 594 C385 594 376 587 376 574 Z" fill="url(#nailNude)"/>
+  <path d="M388 524 L392 576" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Bottom Footer Strip -->
+  <rect x="274" y="624" width="252" height="42" rx="4" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="400" y="649" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#3B2314">30 color nails  |  No Glue Needed</text>
+</svg>

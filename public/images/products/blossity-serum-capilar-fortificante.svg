@@ -1,0 +1,57 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" fill="#FFFFFF"/>
+  <defs>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5C2D3D" stop-opacity="0.20"/>
+      <stop offset="68%" stop-color="#5C2D3D" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#5C2D3D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pinkBox" x1="184" y1="158" x2="394" y2="628" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE7EF"/>
+      <stop offset="55%" stop-color="#F9CEDD"/>
+      <stop offset="100%" stop-color="#F4B6CB"/>
+    </linearGradient>
+    <linearGradient id="goldCollar" x1="484" y1="274" x2="574" y2="274" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A6F1E"/>
+      <stop offset="28%" stop-color="#F7E095"/>
+      <stop offset="58%" stop-color="#D4A43C"/>
+      <stop offset="100%" stop-color="#8A6015"/>
+    </linearGradient>
+    <linearGradient id="goldOil" x1="454" y1="450" x2="604" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7BA56"/>
+      <stop offset="28%" stop-color="#FCE7A2"/>
+      <stop offset="65%" stop-color="#F2CC74"/>
+      <stop offset="100%" stop-color="#CFA03E"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="394" cy="642" rx="250" ry="24" fill="url(#sh)"/>
+  <!-- Blush Pink Box -->
+  <rect x="184" y="158" width="212" height="470" rx="6" fill="url(#pinkBox)" stroke="#F1C2D2" stroke-width="1.5"/>
+  <rect x="184" y="158" width="212" height="18" fill="#E11D6D"/>
+  <text x="290" y="256" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#4A1D2F">STRENGTHENING</text>
+  <text x="290" y="302" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="500" letter-spacing="3" fill="#2A121C">HAIR</text>
+  <text x="290" y="344" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-weight="500" letter-spacing="2" fill="#2A121C">SERUM</text>
+  <line x1="234" y1="368" x2="346" y2="368" stroke="#C59B38" stroke-width="1.5"/>
+  <text x="290" y="398" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#6D3148">FORTIFYING</text>
+  <text x="290" y="418" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" letter-spacing="1" fill="#6D3148">FOR HAIR AND SCALP</text>
+  <text x="290" y="544" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#4A1D2F">Blossity</text>
+  <text x="290" y="564" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2" fill="#9D4C6B">HAIR CARE</text>
+  <text x="290" y="602" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#6D3148">30 ml e · VEGAN</text>
+
+  <!-- Serum Dropper Bottle -->
+  <!-- White Pipette Bulb -->
+  <path d="M510 264 V212 C510 192 548 192 548 212 V264 Z" fill="#FAFAFA" stroke="#E5E7EB" stroke-width="1.5"/>
+  <!-- Gold Collar -->
+  <rect x="486" y="264" width="86" height="58" rx="4" fill="url(#goldCollar)"/>
+  <!-- Glass Bottle Body with Golden Oil -->
+  <path d="M486 322 C464 336 452 358 452 384 V598 C452 618 468 628 488 628 H570 C590 628 606 618 606 598 V384 C606 358 594 336 572 322 Z" fill="#FFFDF7" stroke="#E6D5B8" stroke-width="2"/>
+  <path d="M460 390 C460 368 470 352 488 342 H570 C588 352 598 368 598 390 V594 C598 608 586 618 568 618 H490 C472 618 460 608 460 594 Z" fill="url(#goldOil)" fill-opacity="0.88"/>
+  <!-- Blush Pink Bottle Label -->
+  <rect x="462" y="418" width="134" height="170" rx="4" fill="#FCE7EF" stroke="#F4C7D8" stroke-width="1"/>
+  <text x="529" y="446" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#4A1D2F">STRENGTHENING</text>
+  <text x="529" y="478" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="1.5" fill="#2A121C">HAIR</text>
+  <text x="529" y="504" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="1" fill="#2A121C">SERUM</text>
+  <line x1="494" y1="518" x2="564" y2="518" stroke="#C59B38" stroke-width="1.2"/>
+  <text x="529" y="546" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#4A1D2F">Blossity</text>
+  <text x="529" y="572" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#6D3148">30 ml</text>
+</svg>
